@@ -17,5 +17,5 @@
 - [Creating your first pull request](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Your-First-Pull-Request) 
 
 ## Concepts
-- [Dependency Injection](https://github.com/Frostrix/Dexter/wiki/Dependency-Injection)
-- [Storing Data](https://github.com/Frostrix/Dexter/wiki/Storing-Data)
+- [Dependency Injection](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Dependency-Injection)
+- [Storing Data](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Storing-Data)
