@@ -1,6 +1,6 @@
 # Introduction
 
-This page covers how to land a PR and other aspects of writing code for Dexter other than the actual writing of the code. For guidance on documenting and formatting your code, see the [Style guide](https://github.com/Frostrix/Dexter/wiki/Style-Guide) document.
+This page covers how to land a PR and other aspects of writing code for Dexter other than the actual writing of the code. For guidance on documenting and formatting your code, see the [Style guide](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Style-Guide) document.
 
 ## Overview
 
