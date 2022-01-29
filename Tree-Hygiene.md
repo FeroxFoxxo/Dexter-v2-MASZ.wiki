@@ -1,6 +1,6 @@
 # Introduction
 
-This page covers how to land a PR and other aspects of writing code for Dexter other than the actual writing of the code. For guidance on documenting and formatting your code, see the [Style guide](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Style-Guide) document.
+This page covers how to land a PR and other aspects of writing code for Dexter other than the actual writing of the code. For guidance on documenting and formatting your code, see the [style guide](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Style-Guide) document.
 
 ## Overview
 
@@ -8,7 +8,7 @@ The general process for submitting code to Dexter is as follows:
 
 1. Fork the repository on GitHub (see the [contributing guide](https://github.com/FeroxFoxxo/DexterMASZ/blob/master/CONTRIBUTING.md) for advice on doing this and in general setting up your development environment).
 
-2. Create a branch off master on your GitHub fork of the repository, and implement your change. Make sure it is tested. You must follow the guidelines described in the [Style guide](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Style-Guide) for the Dexter repo.
+2. Create a branch off master on your GitHub fork of the repository, and implement your change. Make sure it is tested. You must follow the guidelines described in the [style guide](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Style-Guide) for the Dexter repo.
 
 3. Submit this branch as a PR to the relevant Dexter repository.
 
