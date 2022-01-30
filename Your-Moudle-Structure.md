@@ -119,7 +119,7 @@ This folder is an interesting one! Similarly to abstract classes, these are used
 
 For example, in adding the guild statistics, `AddGuildStats` is used, which is added to a class like `ModCaseCommentRepository`, and includes a `dynamic` called `stats` in its public method, which sets `stats.comments = await CountCommentsByGuild(guildId);`. Note that this dynamic is an `ExpandoObject`, so fields can be dynamically added to this class. Please reference preexisting 
 
-Example dynamic interface:
+Example interface:
 
 ```cs
 namespace MASZ.Bot.Dynamics;
