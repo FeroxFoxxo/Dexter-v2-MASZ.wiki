@@ -1,6 +1,6 @@
 This wiki is primarily aimed at engineers building or making contributions to Dexter.
 
-If you are new to Dexter, then you will find more general information on the Dexter project, including being able to contact the main developers directly, by joining the [Dexter Development Server](https://discord.gg/DBS664yjWN).
+If you are new to Dexter, then you will find more general information on the Dexter project, including being able to contact the main developers directly, by joining the [Dexter development server](https://discord.gg/DBS664yjWN).
 
 If you want to know what we're likely to do in the future, our roadmap can be found through the development server for Dexter, which can be found by asking on the server's Discord server.
 
