@@ -24,3 +24,4 @@
 - [Dynamics](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Dynamics)
 - [Enums](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Enums)
 - [Events](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Events)
+- [Exceptions](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Exceptions)
