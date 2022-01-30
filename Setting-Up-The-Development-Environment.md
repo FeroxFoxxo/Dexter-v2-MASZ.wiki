@@ -8,7 +8,7 @@ Make sure you have the following dependencies available:
 
     * .NET Desktop Development checked in the Workloads tab.
 
-    * ASP.Net and web development checked in the Workloads tab.
+    * ASP.Net and Web Development checked in the Workloads tab.
 
     * .NET 6.0 Runtime.
 
@@ -30,18 +30,25 @@ By default, Dexter runs the NIGHTLY version of Discord.NET rather than one on NU
 
 5. Click on the checkbox next to Discord.NET (if available) and click the `Install` button next to the prerelease version you wish to update to if you already are not on the current version of Discord.NET.
 
-## Setting Up The Bot Token
+## Setting Up Dexter
 
-Setup for Dexter is simple. All the configuration JSON files represent the configurations needed for Dexter DEV on the official development server. From here, assuming you have access to this server, all you need to do is parse in the token as a command line argument. If you do not have access to this server you are free to edit the JSON configuration files to suit your purpose, provided that in your push request they remain unchanged.
+Setup for Dexter is simple. All the information for him is stored inside of a database. Your database connection information is set as an environmental variable. If you run the bot, and these environmental variables are not set up, Dexter will automatically prompt you to set them up.
 
-To parse the token as a command line argument, please go to `Project > Dexter Properties > Debug > Application arguments`. Here please parse in your token by writing `--token` followed by your token.
+If you don't have a database connection already, you should download MySQL and create a test database and login information. Note, you do not have to create the tables, Dexter will create these for you.
 
-E.G. a token of `NjEzXXX` would be parsed as `--token NjEzXX` in the `Application arguments` dialogue.
+If you're using the local testing, you should specify `local` while setting up Dexter. This will deploy him on localhost, and enable CORS.
+
+You should also set up Angular to run locally. Simply open up `nginx/MASZ/src/app/config/config.ts` and set:
+
+`export const APP_BASE_URL = 'http://127.0.0.1:5565';`
+`export const ENABLE_CORS = true;`
+
+, commenting out the other configuration variables.
 
 ## Starting Dexter
 
-To initialize Dexter, please click the `Start` button at the top of the Visual Studio toolbar. This will build the program and launch it.
+To build the Angular app, please make sure you have Node.JS installed. Then run `npm install --legacy-deps` in the `nginx/MASZ` directory. After that, run `npm start`. The application should now be hosted on `http://localhost:4200`.
 
-Once it has initialized, it will print `Gateway: Ready` and the ASCII art at the top should change to the name of the bot. The title of the console should also change accordingly, showing related information.
+To initialize Dexter, please click the `Start` button at the top of the Visual Studio toolbar. This will build the program and launch it. It will ask you to fill out information about Dexter. Please set these accordingly. Once your application starts, the SWAGGER ui will pop up showing the endpoints for your API.
 
-To enable notifications for when Dexter has booted, please enable the `EnableStartupAlert` field in the `BotConfiguration.JSON` file. This will post into the channel specified in `ModerationLogChannelID`. This boolean value will be overrriden to true if a JSON configuration has not been implemented. You can find out more about JSON configurations in the [Storing Data wiki](https://github.com/Frostrix/Dexter/wiki/Storing-Data).
+To login, please visit `http://localhost:5565/api/v1/login`. Please note, because of how cors works, you cannot login through the angular frontend. You can, however, once you login through this URL, navigate to `https://localhost:4200` to test your frontend, which should now work with your backend API properly.
