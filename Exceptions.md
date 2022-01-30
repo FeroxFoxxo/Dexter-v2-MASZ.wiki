@@ -21,11 +21,11 @@ Then, inside `Exceptions`, you are able to create your own, custom, exception. T
 For example,
 
 ```cs
-namespace MASZ.Punishments.Exceptions;
+namespace MASZ.UserMaps.Exceptions;
 
-public class CaseIsLockedException : ApiException
+public class InvalidUserMapException : ApiException
 {
-	public CaseIsLockedException() : base("Case is locked.", ApiError.ModCaseDoesNotAllowComments)
+	public InvalidUserMapException() : base("Cannot create user map for same user.", ApiError.CannotBeSameUser)
 	{
 	}
 }
