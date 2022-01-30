@@ -33,7 +33,8 @@ public class GuildAuditLogger : Event
 	private readonly InviteEventHandler _eventHandler;
 	private readonly IServiceProvider _serviceProvider;
 
-	public GuildAuditLogger(DiscordSocketClient client, IServiceProvider serviceProvider, InviteEventHandler eventHandler)
+	public GuildAuditLogger(DiscordSocketClient client, IServiceProvider serviceProvider,
+                InviteEventHandler eventHandler)
 	{
 		_client = client;
 		_serviceProvider = serviceProvider;
