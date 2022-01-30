@@ -4,7 +4,7 @@ This is where your repositories and databases are stored.
 
 Your databases should be the name of the module, followed by `Database`, for example `BotDatabase`. You should only have **one database per project**. These databases should **only contain `DbSet`(s), and the methods used to interface with them.
 
-**Note: Each DbSet will be the database's name, followed by the name of the set. For example, `bot_appsettings`.
+**Note:** Each DbSet will be the database's name, followed by the name of the set. For example, `bot_appsettings`.
 
 DbSet(s) are simply tables that use a model to be generated. Please refer to the `Models` discussion below.
 
