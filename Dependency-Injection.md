@@ -42,7 +42,3 @@ public class GuildAuditLogger : Event
 	}
 }
 ```
-
-### Dexter Dependencies
-
-The conventional scheme for Dexter is to inject the properties through public getters and setters. This makes the code easier to read.
