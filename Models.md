@@ -21,7 +21,7 @@ public class ApiToken
 }
 ```
 
-**Note:** each modal must have a `[Key]` attribute.
+**Note:** each model must have a `[Key]` attribute.
 
 Models can also have multiple other attributes, such as:
 
