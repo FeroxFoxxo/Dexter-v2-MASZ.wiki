@@ -117,7 +117,7 @@ Data Transferable Objects, DTOs, are used to communicate with the dashboard. The
 
 This folder is an interesting one! Similarly to abstract classes, these are used to make sure all our code can be abstracted and referenced throughout the solution. However! This contains a bunch of `interface`(s), which can be applied to, say, a database, to, commonly, ***dynamically add information to a controller or command from outside its project.*** This way you do not need to add a reference to your databases from other projects.
 
-For example, in adding the guild statistics, `AddGuildStats` is used, which is added to a class like `ModCaseCommentRepository`, and includes a `dynamic` called `stats` in its public method, which sets `stats.comments = await CountCommentsByGuild(guildId);`. Note that this dynamic is an `ExpandoObject`, so fields can be dynamically added to this class. Please reference preexisting 
+For example,
 
 Example interface:
 
