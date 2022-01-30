@@ -417,3 +417,54 @@ public class PunishmentEventAnnouncer : Event
 	}
 }
 ```
+
+#### Audit
+
+This class sends a message directly to the audit logger of the bot, to notify that an action has been made. It should not be as detailed as an annouuncer, just stating that something has run. This is only for the use of the site admins, and should also extends and implement `Event`, taking reference to the `AuditLogger` service and the related event handler. For example, 
+
+```cs
+namespace MASZ.Punishments.Events;
+
+public class PunishmentEventAudit : Event
+{
+	private readonly AuditLogger _auditLogger;
+	private readonly PunishmentEventHandler _punishmentEventHandler;
+
+	public PunishmentEventAudit(AuditLogger auditLogger, PunishmentEventHandler punishmentEventHandler)
+	{
+		_auditLogger = auditLogger;
+		_punishmentEventHandler = punishmentEventHandler;
+	}
+
+	public void RegisterEvents()
+	{
+		_punishmentEventHandler.OnFileUploaded += OnFileUploaded;
+	}
+
+	private Task OnFileUploaded(UploadedFile fileInfo, ModCase modCase, IUser actor)
+	{
+		_auditLogger.QueueLog(
+			$"**File** `{fileInfo.Name}` uploaded to case {modCase.GuildId}/{modCase.CaseId} by <@{actor.Id}>.");
+		return Task.CompletedTask;
+	}
+}
+```
+
+#### Event Handler
+
+This class contains a list of events that other classes can invoke internally. This is used if multiple classes, perhaps from different projects, need to hook into the same event. It should extend `InternalEventHandler`. For instance,
+
+```cs
+namespace MASZ.UserNotes.Events;
+
+public class UserNoteEventHandler : InternalEventHandler
+{
+	internal readonly AsyncEvent<Func<UserNote, IUser, Task>> UserNoteCreatedEvent = new();
+
+	public event Func<UserNote, IUser, Task> OnUserNoteCreated
+	{
+		add => UserNoteCreatedEvent.Add(value);
+		remove => UserNoteCreatedEvent.Remove(value);
+	}
+}
+```
