@@ -25,7 +25,7 @@ namespace Dexter.XYZ;
 
 public class XYZModule : Module
 {
-	public override string Maintainer => "Ferox";
+	public override string Maintainer => "XYZ Maintainer";
 
 	public override string[] Contributors { get; } = { "XYZ Person" };
 
