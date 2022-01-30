@@ -11,5 +11,5 @@
 ## Development 
 - [Setting up the development environment](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Setting-Up-The-Development-Environment)
 - [Getting started with dependency injection](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Dependency-Injection)
-- [Creating your first module](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Creating-Your-First-Module)
+- [Your module structure](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Your-Moudle-Structure)
 - [Creating your first pull request](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Your-First-Pull-Request) 
