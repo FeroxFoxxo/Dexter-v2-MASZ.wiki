@@ -4,6 +4,29 @@ Typically, the `Events` folder contains a *maximum* of three classes, though may
 
 These may include, though are optional:
 
+### Event Handler
+
+This class contains a list of events that other classes can invoke internally. This is used if multiple classes, perhaps from different projects, need to hook into the same event. It should extend `InternalEventHandler`. For instance,
+
+```cs
+namespace MASZ.UserNotes.Events;
+
+public class UserNoteEventHandler : InternalEventHandler
+{
+	internal readonly AsyncEvent<Func<UserNote, IUser, Task>> UserNoteCreatedEvent = new();
+
+	public event Func<UserNote, IUser, Task> OnUserNoteCreated
+	{
+		add => UserNoteCreatedEvent.Add(value);
+		remove => UserNoteCreatedEvent.Remove(value);
+	}
+}
+```
+
+To hook into this event, you can use `_eventHandler.yourevent += METHOD`.
+
+To run this event, you can use `_eventHandler.yourevent.Invoke(yourdata);`. Note, you must be `using MASZ.Bot.Extensions;`.
+
 ### Announcer
 
 This class *announces* events that have happened __to a guild__. Such as the *mod notification webhook*. It typically will extend `Event`, and will have a service provider and the event handler for that project. For instance,
@@ -99,26 +122,3 @@ public class PunishmentEventAudit : Event
 	}
 }
 ```
-
-### Event Handler
-
-This class contains a list of events that other classes can invoke internally. This is used if multiple classes, perhaps from different projects, need to hook into the same event. It should extend `InternalEventHandler`. For instance,
-
-```cs
-namespace MASZ.UserNotes.Events;
-
-public class UserNoteEventHandler : InternalEventHandler
-{
-	internal readonly AsyncEvent<Func<UserNote, IUser, Task>> UserNoteCreatedEvent = new();
-
-	public event Func<UserNote, IUser, Task> OnUserNoteCreated
-	{
-		add => UserNoteCreatedEvent.Add(value);
-		remove => UserNoteCreatedEvent.Remove(value);
-	}
-}
-```
-
-To hook into this event, you can use `_eventHandler.yourevent += METHOD`.
-
-To run this event, you can use `_eventHandler.yourevent.Invoke(yourdata);`. Note, you must be `using MASZ.Bot.Extensions;`.
