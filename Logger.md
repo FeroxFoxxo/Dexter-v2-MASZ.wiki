@@ -11,3 +11,5 @@ public override void AddLogging(ILoggingBuilder loggingBuilder)
 	loggingBuilder.AddProvider(new LoggerProvider());
 }
 ```
+
+To create your own logger, please reference Microsoft's documentation on the subject.
