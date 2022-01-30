@@ -29,3 +29,5 @@
 - [Identities](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Identities)
 - [Loggers](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Loggers)
 - [Middlewares](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Middlewares)
+- [Middlewares](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Middlewares)
+- [Middlewares](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Middlewares)
