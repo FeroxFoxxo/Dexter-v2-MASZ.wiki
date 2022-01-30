@@ -7,7 +7,7 @@ foreach (var type in serviceCacher.GetClassTypes<Translator>())
 	services.AddScoped(type);
 ```
 
-Note that you can both have `Transient`, `Scoped`, or `Singleton` classes. Typically, you'll be using scoped classes, which are disposed after it goes out of scope, or singletons, which have lives that span across the entire lifetime of the program.
+Note that you can both have `Transient`, `Scoped`, or `Singleton` classes. Typically, you'll be using scoped classes, which are disposed of after they leave the scope of the program, or singletons, which have lives that span across the entire lifetime of the program.
 
 To use a scoped class, please use:
 
