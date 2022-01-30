@@ -167,6 +167,8 @@ In this route, the guild id is variable. Such, we define it through {}'s. To get
 
 There are a variety of different attributes to use in these methods, so please reference the Microsoft documentation if you need to.
 
+To return data, you can use a method like `return Ok()`.
+
 #### Authentication
 
 As part of authenticated controllers, users may only be able to do certain things based on who they are. This is defined through their *identity*.
@@ -174,6 +176,21 @@ As part of authenticated controllers, users may only be able to do certain thing
 To authenticate repositories, as well as get the current identity, you **must** run ``var identity = await SetupAuthentication();`` in your method. Note, you do not *need* to use the identity if you're just authenticating your repositories, and you can set it to a wildcard character, but you *must* run this command.
 
 To make sure someone only has a certain permission, you're able to run `await identity.RequirePermission(DiscordPermission.Moderator, guildId);`. This will throw a 404 error if the user does not have the required permission to run this controller.
+
+For example,
+```
+[HttpDelete("{caseId}/restore")]
+public async Task<IActionResult> RestoreModCase([FromRoute] ulong guildId, [FromRoute] int caseId)
+{
+	var identity = await SetupAuthentication();
+
+	await identity.RequirePermission(DiscordPermission.Moderator, guildId);
+
+	var modCase = await _modCaseRepository.RestoreCase(guildId, caseId);
+
+	return Ok(modCase);
+}
+```
 
 ### Data
 
