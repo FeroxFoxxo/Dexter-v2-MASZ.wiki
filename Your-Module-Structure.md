@@ -349,3 +349,71 @@ public class ModCaseCommentRepository : Repository, AddGuildStats
 Self explanatory, this class contains all the enums for the project. Please note, the project *should not* contain enums outside of this class for the sake of organization.
 
 Enums should be defined as public. For example, `public enum CaseCreationType {}`.
+
+### Events
+
+Typically, the `Events` folder contains a *maximum* of three classes, though may contain more regarding circumstance.
+
+These may include, though are optional:
+
+#### Announcer
+
+This class *announces* events that have happened __to a guild__. Such as the *mod notification webhook*. It typically will extend `Event`, and will have a service provider and the event handler for that project. For instance,
+
+```cs
+namespace MASZ.Punishments.Events;
+
+public class PunishmentEventAnnouncer : Event
+{
+	private readonly PunishmentEventHandler _eventHandler;
+	private readonly ILogger<PunishmentEventAnnouncer> _logger;
+	private readonly IServiceProvider _serviceProvider;
+
+	public PunishmentEventAnnouncer(PunishmentEventHandler eventHandler,
+		ILogger<PunishmentEventAnnouncer> logger, IServiceProvider serviceProvider)
+	{
+		_eventHandler = eventHandler;
+		_logger = logger;
+		_serviceProvider = serviceProvider;
+	}
+
+	public void RegisterEvents()
+	{
+		_eventHandler.OnModCaseCommentCreated += async (a, b) => await AnnounceComment(a, b, RestAction.Created);
+
+		_eventHandler.OnModCaseCommentUpdated += async (a, b) => await AnnounceComment(a, b, RestAction.Updated);
+
+		_eventHandler.OnModCaseCommentDeleted += async (a, b) => await AnnounceComment(a, b, RestAction.Deleted);
+	}
+
+	private async Task AnnounceComment(ModCaseComment comment, IUser actor, RestAction action)
+	{
+		// NOTE: TO ACCESS SCOPED SERVICES YOU MUST USE A SCOPE
+
+		using var scope = _serviceProvider.CreateScope();
+
+		_logger.LogInformation(
+			$"Announcing comment {comment.Id} in case {comment.ModCase.GuildId}/{comment.ModCase.CaseId}.");
+
+		var guildConfig = await scope.ServiceProvider.GetRequiredService<GuildConfigRepository>()
+			.GetGuildConfig(comment.ModCase.GuildId);
+
+		if (!string.IsNullOrEmpty(guildConfig.ModInternalNotificationWebhook))
+		{
+			_logger.LogInformation(
+				$"Sending internal webhook for comment {comment.ModCase.GuildId}/{comment.ModCase.CaseId}/{comment.Id} to {guildConfig.ModInternalNotificationWebhook}.");
+
+			try
+			{
+				var embed = await comment.CreateCommentEmbed(action, actor, scope.ServiceProvider);
+				await DiscordRest.ExecuteWebhook(guildConfig.ModInternalNotificationWebhook, embed.Build());
+			}
+			catch (Exception e)
+			{
+				_logger.LogError(e,
+					$"Error while announcing comment {comment.ModCase.GuildId}/{comment.ModCase.CaseId}/{comment.Id} to {guildConfig.ModInternalNotificationWebhook}.");
+			}
+		}
+	}
+}
+```
