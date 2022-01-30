@@ -120,7 +120,7 @@ This defines any controllers in the project. Controllers are REST endpoints wher
 
 Controllers that do **not** require the user to have been logged in through Discord can be defined through implementing `BaseController`. **However**, this is incredibly dangerous and will use Dexter to log in if you add any repositories, *essentially* giving this controller administrative permissions and bypassing any checks. This is incredibly dangerous for accessing and modifying data! Instead you should be using `AuthenticatedController`.
 
-To create a **BaseController**, you can use the following structure:
+To create a ``BaseController``, you can use the following structure:
 
 ```cs
 namespace MASZ.Bot.Controllers;
@@ -148,6 +148,8 @@ public class TokenController : AuthenticatedController
 	}
 }
 ```
+
+**Note: Both of these *require* you to add the [Route] to the controller. This **must** start with ``api/v1``, followed by your endpoint.
 
 ### Data
 
