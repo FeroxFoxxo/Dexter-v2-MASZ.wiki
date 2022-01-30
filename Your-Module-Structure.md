@@ -153,7 +153,7 @@ public class TokenController : AuthenticatedController
 
 To create an endpoint, you can use a variety of different attributes. To learn more, please visit [the official Microsoft documentation](https://docs.microsoft.com/en-us/aspnet/core/mvc/controllers/routing?view=aspnetcore-6.0#http-verb-templates).
 
-Simply, to create a REST endpoint you can use a variety of attributes describing the verb of the HTTP request. For instance, `[HttpPost]` [HttpDelete]` `[HttpGet]` etc.
+Simply, to create a REST endpoint you can use a variety of attributes describing the verb of the HTTP request. For instance, `[HttpPost]` `[HttpDelete]` `[HttpGet]` etc.
 
 Each method must return an `IActionResult`, stating whether the request was successful. This may be asynchronous aswell, by using `public async Task<IActionResult>``.
 
