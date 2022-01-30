@@ -131,7 +131,7 @@ public class BotEnumControllers : BaseController
 }
 ```
 
-To create an `AuthenticatedController`, the process is a little different. **If you are using any repositories, you will need to add them to the base() constructor for them to be authenticated. For instance,
+To create an `AuthenticatedController`, the process is a little different. **If you are using any repositories, you will need to add them to the base() constructor for them to be authenticated.** For instance,
 
 ```cs
 namespace MASZ.Bot.Controllers;
