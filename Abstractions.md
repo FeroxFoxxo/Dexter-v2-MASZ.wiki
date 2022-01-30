@@ -1,6 +1,3 @@
-
-### Abstractions
-
 These are used for classes that are abstracted, dynamically loaded through the service provider, and commonly used by dependent projects aswell. For example, the `Bot` project has many abstract classes, such as `DataContext` and `Event`, which are loaded in through the `BotModule.cs` class in the base of the project. These are *usually* dynamically loaded in through the `AddServices`, a virtual method in `Module`, though in some cases may be loaded in through `AddPreServices`.
 
 To add abstracted classes to the service provider:
