@@ -112,7 +112,7 @@ public class Cleanup : Command<Cleanup>
 }
 ```
 
-**NOTE:** if you are using any repositories in your command that are authenticated, you should VERIFY YOUR IDENTITY. To do this, simply run the `.AsUser(Identity);` method.
+**NOTE:** if you are using any repositories in your command that are authenticated, you should *verify your identity*. To do this, simply run the `.AsUser(Identity);` method.
 
 ### Controllers
 
