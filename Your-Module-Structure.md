@@ -176,7 +176,7 @@ To authenticate repositories, as well as get the current identity, you **must** 
 To make sure someone only has a certain permission, you're able to run `await identity.RequirePermission(DiscordPermission.Moderator, guildId);`. This will throw a 404 error if the user does not have the required permission to run this controller.
 
 For example,
-```
+```cs
 [HttpDelete("{caseId}/restore")]
 public async Task<IActionResult> RestoreModCase([FromRoute] ulong guildId, [FromRoute] int caseId)
 {
