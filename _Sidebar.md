@@ -13,3 +13,14 @@
 - [Getting started with dependency injection](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Dependency-Injection)
 - [Your module structure](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Your-Module-Structure)
 - [Creating your first pull request](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Your-First-Pull-Request) 
+
+## Project Structure
+- [Abstractions](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Abstractions)
+- [Attributes](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Attributes)
+- [Commands](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Commands)
+- [Controllers](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Controllers)
+- [Data](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Data)
+- [DTOs](https://github.com/FeroxFoxxo/DexterMASZ/wiki/DTOs)
+- [Dynamics](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Dynamics)
+- [Enums](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Enums)
+- [Events](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Events)
