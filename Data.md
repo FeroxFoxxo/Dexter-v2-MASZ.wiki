@@ -1,4 +1,4 @@
-#### Databases
+### Databases
 
 This is where your repositories and databases are stored.
 
@@ -48,7 +48,7 @@ public class PunishmentDatabase : DataContext<PunishmentDatabase>, DataContextCr
 }
 ```
 
-#### Repositories
+### Repositories
 
 Repositories should be named the DBSet it references, followed by `Repository`. Repositories should extend `Repository`.
 
