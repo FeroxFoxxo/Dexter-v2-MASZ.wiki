@@ -39,5 +39,10 @@ public class ScheduledCacher : Event
 
 		await Task.Run(() => eventTimer.Start());
 	}
+
+	public async Task LoopThroughCaches()
+	{
+		...
+	}
 }
 ```
