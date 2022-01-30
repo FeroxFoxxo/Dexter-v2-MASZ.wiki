@@ -115,9 +115,7 @@ Data Transferable Objects, DTOs, are used to communicate with the dashboard. The
 
 ### Dynamics
 
-This folder is an interesting one! Similarly to abstract classes, these are used to make sure all our code can be abstracted and referenced throughout the solution. However! This contains a bunch of `interface`(s), which can be applied to, say, a database, to, commonly, ***dynamically add information to a controller or command from outside its project.*** This way you do not need to add a reference to your databases from other projects.
-
-For example,
+This folder is an interesting one! Similarly to abstract classes, these are used to make sure all our code can be abstracted and referenced throughout the solution. However! This contains a bunch of `interface`(s), which can be applied to, say, a database, to, commonly, ***dynamically add information to a controller or command from outside its project.*** This way you do not need to add a reference to your databases from other projects. For example,
 
 Example interface:
 
