@@ -10,12 +10,9 @@
 
 ## Development 
 - [Setting up the development environment](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Setting-Up-The-Development-Environment)
+- [Getting started with dependency injection](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Dependency-Injection)
 - [Creating your first module](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Creating-Your-First-Module)
 - [Creating your first command](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Creating-Your-First-Command)
 - [Creating your first service](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Creating-Your-First-Service)
 - [Creating your first database](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Creating-Your-First-Database)
 - [Creating your first pull request](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Your-First-Pull-Request) 
-
-## Concepts
-- [Dependency Injection](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Dependency-Injection)
-- [Storing Data](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Storing-Data)
