@@ -33,4 +33,3 @@
 - [Models](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Models)
 - [Services](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Services)
 - [Translators](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Translators)
-- [Views](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Views)
