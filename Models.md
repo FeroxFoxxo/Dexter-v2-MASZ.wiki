@@ -27,3 +27,8 @@ Models can also have multiple other attributes, such as:
 
 - `[JsonIgnore]`, if you don't want a property to be serialized to JSON if you are sending it through a controller.
 - `[NotMapped]`, if you don't want Entity Database to map a property to the database (EFCore is an ORM).
+
+Models can also store:
+
+- Ulong[]s, though these will be converted and stored as JSON when mapped in a database.
+- String[]s, though these will be converted and stored as JSON when mapped in a database.
