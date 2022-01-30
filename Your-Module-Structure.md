@@ -468,3 +468,6 @@ public class UserNoteEventHandler : InternalEventHandler
 	}
 }
 ```
+
+To hook into this event, you can use ``_eventHandler.yourevent += METHOD``
+To run this event, you can use ``_eventHandler.yourevent.Invoke(yourdata);``
