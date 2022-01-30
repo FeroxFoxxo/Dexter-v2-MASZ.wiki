@@ -1,9 +1,9 @@
-### What is the Model
+### What is a model?
 
-- A Model is a normal C# class.
-- A Model is responsible for handling data and business logic.
-- A Model represents the shape of the data.
-- A Model is responsible for handling database related changes
+- A model is a normal C# class.
+- A model is responsible for handling data and business logic.
+- A model represents the shape of the data.
+- A model is responsible for handling database related changes
 
 What a model might look like:
 
