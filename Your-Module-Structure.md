@@ -58,7 +58,7 @@ public class XYZModule : Module
 
 ### Abstractions
 
-These are used for classes that are abstracted, dynamically loaded through the service provider, and commonly used by dependent projects aswell. For example, the `Bot` project has many abstract classes, such as `DataContext` and `Event`, which are loaded in through the `BotModule.cs` class in the base of the project. These are *usually* dynamically loaded in through the `AddServices`, a virtual method in `Module`.`
+These are used for classes that are abstracted, dynamically loaded through the service provider, and commonly used by dependent projects aswell. For example, the `Bot` project has many abstract classes, such as `DataContext` and `Event`, which are loaded in through the `BotModule.cs` class in the base of the project. These are *usually* dynamically loaded in through the `AddServices`, a virtual method in `Module`.
 
 To add abstracted classes to the service provider:
 
@@ -118,9 +118,9 @@ public class Cleanup : Command<Cleanup>
 
 This defines any controllers in the project. Controllers are REST endpoints where you can send data externally from Dexter to the web, and his own dashboard.
 
-Controllers that do **not** require the user to have been logged in through Discord can be defined through implementing `BaseController`. HOWEVER, this is incredibly dangerous and will use Dexter to log in if you add any repositories, *essentially* giving this controller administrative permissions and bypassing any checks. This is incredibly dangerous for accessing and modifying data! Instead you should be using `AuthenticatedController`.
+Controllers that do **not** require the user to have been logged in through Discord can be defined through implementing `BaseController`. **However**, this is incredibly dangerous and will use Dexter to log in if you add any repositories, *essentially* giving this controller administrative permissions and bypassing any checks. This is incredibly dangerous for accessing and modifying data! Instead you should be using `AuthenticatedController`.
 
-To create a controller, you can use the following structure:
+To create a **BaseController**, you can use the following structure:
 
 ```cs
 namespace MASZ.Bot.Controllers;
@@ -131,7 +131,23 @@ public class BotEnumControllers : BaseController
 }
 ```
 
-To create an `AuthenticatedController`, the process is a little different. **If you are using any repositories, you will need to add them 
+To create an `AuthenticatedController`, the process is a little different. **If you are using any repositories, you will need to add them to the base() constructor for them to be authenticated. For instance,
+
+```cs
+namespace MASZ.Bot.Controllers;
+
+[Route("api/v1/token")]
+public class TokenController : AuthenticatedController
+{
+	private readonly TokenRepository _tokenRepo;
+
+	public TokenController(IdentityManager identityManager, TokenRepository tokenRepo) :
+		base(tokenRepo)
+	{
+		_tokenRepo = tokenRepo;
+	}
+}
+```
 
 ### Data
 
