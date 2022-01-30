@@ -26,3 +26,4 @@
 - [Events](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Events)
 - [Exceptions](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Exceptions)
 - [Extensions](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Extensions)
+- [Identities](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Identities)
