@@ -66,6 +66,8 @@ public class PunishmentEventAnnouncer : Event
 }
 ```
 
+**NOTE: If you need to create any embeds, you should be making them in the `Extensions/XYZCreator.cs` class.
+
 ### Audit
 
 This class sends a message directly to the audit logger of the bot, to notify that an action has been made. It should not be as detailed as an annouuncer, just stating that something has run. This is only for the use of the site admins, and should also extends and implement `Event`, taking reference to the `AuditLogger` service and the related event handler. For example, 
