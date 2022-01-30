@@ -30,5 +30,5 @@ Models can also have multiple other attributes, such as:
 
 Models can also store:
 
-- Ulong[]s, though these will be converted and stored as JSON when mapped in a database.
-- String[]s, though these will be converted and stored as JSON when mapped in a database.
+- `Ulong[]`s, though these will be converted and stored as JSON when mapped in a database.
+- `String[]`s, though these will be converted and stored as JSON when mapped in a database.
