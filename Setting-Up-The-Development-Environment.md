@@ -43,7 +43,7 @@ You should also set up Angular to run locally. Simply open up `nginx/MASZ/src/ap
 `export const APP_BASE_URL = 'http://127.0.0.1:5565';`
 `export const ENABLE_CORS = true;`
 
-, commenting out the other configuration variables.
+making sure to comment out the other configuration variables.
 
 ## Starting Dexter
 
