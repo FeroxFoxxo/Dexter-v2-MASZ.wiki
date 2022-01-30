@@ -27,7 +27,7 @@ public class XYZModule : Module
 {
 	public override string Maintainer => "XYZ Maintainer";
 
-	public override string[] Contributors { get; } = { "XYZ Person" };
+	public override string[] Contributors { get; } = { "XYZ Contributor" };
 
 	public override string[] Translators { get; } = { "XYZ Translator" };
 }
