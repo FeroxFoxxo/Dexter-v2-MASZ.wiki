@@ -49,3 +49,18 @@ public class XYZModule : Module
 
 </Project>
 ```
+
+## Further information
+
+This module class contains a variety of methods that you can override to run in your module. This includes:
+
+`AddLogging`
+`AddPreServices`
+`AddServices`
+`ConfigureServices`
+`PostBuild`
+
+Aswell as the following methods for the inbuilt, WebModule class:
+
+`AddAuthorizationPolicy`
+`PostWebBuild`
