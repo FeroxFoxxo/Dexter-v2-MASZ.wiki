@@ -4,11 +4,13 @@ This is where your repositories and databases are stored.
 
 Your databases should be the name of the module, followed by `Database`, for example `BotDatabase`. You should only have **one database per project**. These databases should **only contain `DbSet`(s), and the methods used to interface with them.
 
+**Note: Each DbSet will be the database's name, followed by the name of the set. For example, `bot_appsettings`.
+
 DbSet(s) are simply tables that use a model to be generated. Please refer to the `Models` discussion below.
 
 To initialize a database, you will need to both add a `DataContext<T>`, where `T` is the type of your database, as well as the `DataContextCreate` interface. This interface will require you to add a static method, which is used to ad the context to the service provider on startup.
 
-**NOTE: `DbSet`(s) should NEVER be referenced outside of the Database class, and these methods INSIDE the database class should **only** be used by the repository class that is for the `DbSet` that method uses.
+**NOTE:** `DbSet`(s) should NEVER be referenced outside of the Database class, and these methods INSIDE the database class should **only** be used by the repository class that is for the `DbSet` that method uses.
 
 These databases can also override the model creation by using the `OverrideModelCreating` method. **Please do NOT use the normal `OnModelCreating` method as this will override important module building that the base, DataContext, uses, such as the schema definition and the converters for structures like `ulong[]`.
 
