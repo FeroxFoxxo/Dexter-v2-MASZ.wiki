@@ -1,5 +1,7 @@
 ### Databases
 
+**PLEASE NOTE:** Changes to models in databases ***require*** you to update the migrations for those models. Please make sure you familiarize yourself with how to create migrations in EFCore after this article, and further, what a model actually is, which we use for DbSet<>, through the information on the right-hand sidebar.
+
 This is where your repositories and databases are stored.
 
 Your databases should be the name of the module, followed by `Database`, for example `BotDatabase`. You should only have **one database per project**. These databases should **only contain `DbSet`(s), and the methods used to interface with them.
