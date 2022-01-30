@@ -86,7 +86,7 @@ For attributes that are used in defining whether or not a user can use a command
 
 ### Commands
 
-Each command class should be named the command. For example, `Cleanup` or `Feature`. This command should implement `: Command<T>`. For instance, `Cleanup : Command<Cleanup>`.
+Each command class should be named the command. For example, `Cleanup` or `Feature`. This command should implement `Command<T>`. For instance, `Cleanup : Command<Cleanup>`.
 
 Each slash command should have various attributes defined to its usage. Commonly, to create a slash command you need the `SlashCommand` attribute. Other attributes include the `Require` attribute for permissions, or the `Summary` attribute for defining a parameter.
 
