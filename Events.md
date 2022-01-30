@@ -89,7 +89,7 @@ public class PunishmentEventAnnouncer : Event
 }
 ```
 
-**NOTE: If you need to create any embeds, you should be making them in the `Extensions/XYZCreator.cs` class.
+**NOTE:** If you need to create any embeds, you should be making them in the `Extensions/XYZCreator.cs` class.
 
 ### Audit
 
