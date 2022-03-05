@@ -38,7 +38,7 @@ If you don't have a database connection already, you should download MySQL and c
 
 If you're using the local testing, you should specify `local` while setting up Dexter. This will deploy him on localhost, and enable CORS.
 
-You should also set up Angular to run locally. Simply open up `nginx/MASZ/src/app/config/config.ts` and set:
+You should also set up Angular to run locally. Simply open up `frontend/dexter/src/app/config/config.ts` and set:
 
 `export const APP_BASE_URL = 'http://127.0.0.1:5565';`
 `export const ENABLE_CORS = true;`
