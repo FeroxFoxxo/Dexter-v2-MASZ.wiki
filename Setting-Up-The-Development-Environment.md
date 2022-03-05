@@ -47,7 +47,7 @@ making sure to comment out the other configuration variables.
 
 ## Starting Dexter
 
-To build the Angular app, please make sure you have Node.JS installed. Then run `npm install --legacy-peer-deps` in the `nginx/MASZ` directory. After that, run `npm start`. The application should now be hosted on `http://localhost:4200`.
+To build the Angular app, please make sure you have Node.JS installed. Then run `npm install --legacy-peer-deps` in the `frontend/dexter` directory. After that, run `npm start`. The application should now be hosted on `http://localhost:4200`.
 
 To initialize Dexter, please click the `Start` button at the top of the Visual Studio toolbar. This will build the program and launch it. It will ask you to fill out information about Dexter. Please set these accordingly. Once your application starts, the SWAGGER ui will pop up showing the endpoints for your API.
 
