@@ -34,18 +34,18 @@ To create a new project, you will need to click the right mouse button on the so
 
 Once you have created a new project, you'll need to be able to add it to Dexter. To do this, create a new class by right clicking the project, press `Add`, `New Item`, `Class`. Name the class the feature, followed my `Module`, such as `GuildAuditModule.cs` or `BotModule.cs`.
 
-Then, override the default values for the Maintainer, Contributors, and Translators. Set your own name as the maintainer. If you work on anybody else's module, please append your name to the end of the Contributors list. It is not necessary to have any translators, and can be set to an empty array. Please use your Discord username for these.
+Then, override the default values for the Creator, Contributors, and Translators. Set your own name as the creator. If you work on anybody else's module, please append your name to the end of the Contributors list. It is not necessary to have any translators, and can be set to an empty array. Please use your Discord username for these.
 
 **For example:**
 
 ```cs
-using MASZ.Bot.Abstractions;
+using Bot.Abstractions;
 
 namespace Dexter.XYZ;
 
 public class XYZModule : Module
 {
-	public override string Maintainer => "XYZ Maintainer";
+	public override string Creator => "XYZ Creator";
 
 	public override string[] Contributors { get; } = { "XYZ Contributor" };
 
