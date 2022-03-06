@@ -41,7 +41,7 @@ Then, override the default values for the Creator, Contributors, and Translators
 ```cs
 using Bot.Abstractions;
 
-namespace Dexter.XYZ;
+namespace XYZ;
 
 public class XYZModule : Module
 {
