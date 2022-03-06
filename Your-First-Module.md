@@ -11,7 +11,7 @@ Features should be named `Dexter.FEATURE` for features specific to Dexter, else 
 To create a new project, you will need to click the right mouse button on the solution, press `Add`, `New Project`, then click on `Class Library`.
 
 
-**Please note:** to use the Module class, your project __MUST__ contain a reference to `MASZ.Bot` or a project that *itself* has a reference to `Bot`, for instance the `Punishment` project, *if you project requires this as a dependency*, with preview features set to `True`. The following is an example of the project file, found via double clicking the project.
+**Please note:** to use the Module class, your project __MUST__ contain a reference to `MASZ.Bot` or a project that *itself* has a reference to `Bot`, for instance the `Punishment` project, *if your project requires this as a dependency*, with preview features set to `True`. The following is an example of the project file, found via double clicking the project.
 
 ```xml
 <Project Sdk="Microsoft.NET.Sdk">
