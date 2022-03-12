@@ -2,6 +2,8 @@
 
 **PLEASE NOTE:** Changes to models in databases ***require*** you to update the migrations for those models. Please make sure you familiarize yourself with how to create migrations in EFCore after this article, and further, what a model actually is, which we use for DbSet<>, through the information on the right-hand sidebar.
 
+Each update to a database must have migrations generated for it. This can be done in the PowerShell Visual studio NUGET window by using ``AddMigration MIGRATION NAME -Context DATABASE NAME`` and switch your project to the project the database exists in.
+
 This is where your repositories and databases are stored.
 
 Your databases should be the name of the module, followed by `Database`, for example `BotDatabase`. You should only have **one database per project**. These databases should **only contain `DbSet`(s), and the methods used to interface with them.
@@ -14,7 +16,7 @@ To initialize a database, you will need to both add a `DataContext<T>`, where `T
 
 **NOTE:** `DbSet`(s) should NEVER be referenced outside of the Database class, and these methods INSIDE the database class should **only** be used by the repository class that is for the `DbSet` that method uses.
 
-These databases can also override the model creation by using the `OverrideModelCreating` method. **Please do NOT use the normal `OnModelCreating` method as this will override important module building that the base, DataContext, uses, such as the schema definition and the converters for structures like `ulong[]`.
+These databases can also override the model creation by using the `OverrideModelCreating` method. **Please do NOT** use the normal `OnModelCreating` method as this will override important module building that the base, DataContext, uses, such as the schema definition and the converters for structures like `ulong[]`.
 
 For example,
 
