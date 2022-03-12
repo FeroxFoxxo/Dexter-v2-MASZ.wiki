@@ -2,7 +2,7 @@
 
 **PLEASE NOTE:** Changes to models in databases ***require*** you to update the migrations for those models. Please make sure you familiarize yourself with how to create migrations in EFCore after this article, and further, what a model actually is, which we use for DbSet<>, through the information on the right-hand sidebar.
 
-Each update to a database must have migrations generated for it. This can be done in the PowerShell Visual studio NUGET window by using ``AddMigration MIGRATION NAME -Context DATABASE NAME`` and switch your project to the project the database exists in.
+Each update to a database must have migrations generated for it. This can be done in the PowerShell Visual studio NUGET window by using ``Add-Migration MIGRATION NAME -Context DATABASE NAME`` and switch your project to the project the database exists in.
 
 This is where your repositories and databases are stored.
 
