@@ -21,7 +21,6 @@
 - [Controllers](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Controllers)
 - [Data](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Data)
 - [DTOs](https://github.com/FeroxFoxxo/DexterMASZ/wiki/DTOs)
-- [Dynamics](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Dynamics)
 - [Enums](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Enums)
 - [Events](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Events)
 - [Exceptions](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Exceptions)
@@ -32,4 +31,3 @@
 - [Migrations](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Migrations)
 - [Models](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Models)
 - [Services](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Services)
-- [Translators](https://github.com/FeroxFoxxo/DexterMASZ/wiki/Translators)
