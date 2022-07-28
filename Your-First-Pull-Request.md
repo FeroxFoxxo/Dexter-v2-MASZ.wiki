@@ -25,4 +25,4 @@ With the fully developed branch now in an available repository, head back to [th
 6. Give your pull request a meaningful but concise title, and explain the nature of the feature you created in the description, what niche it fills, and overall why you made it and what there is to watch out for; if anything.
 7. Submit your pull request and wait for approval. At least one of the project managers will leave a "LGTM" (Looks Good To Me) comment to let you know of their approval. 
 
-After this process is over, your project branched will be merged into the master branch and thus the live version of the bot! You may then delete the branch you created in your remote and even the entire forked repository as a whole. You should then work from the updated master branch as usual.
+After this process is over, your project branch will be merged into the master branch and thus the live version of the bot! You may then delete the branch you created in your remote and even the entire forked repository as a whole. You should then work from the updated master branch as usual.
