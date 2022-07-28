@@ -8,9 +8,9 @@ Any publicly settable properties will also be filled in the same manner.
 
 ## The Launch Project
 
-The Launch project is the entrance of the program. It is where all modules are created and injected into all of their respected classes and where the bot starts up.
+The Launch project is the entrance of the program. It is where all modules are created and injected into all of their respective classes and where the bot starts up.
 
-The following classes can be injected, as are loaded up through reflection. These are commonly injected in the `BotModule` class, through the `AddPreServices` and `AddServices` overridden methods.
+The following classes can be injected, as they are loaded up through reflection. These are commonly injected in the `BotModule` class, through the `AddPreServices` and `AddServices` overridden methods.
 
 - An instance of the `DiscordSocketClient` and `InteractionService`.
 - All database classes, i.e. classes extending `DbContext`, with data objects from their SQLite databases, as scoped dependencies.
